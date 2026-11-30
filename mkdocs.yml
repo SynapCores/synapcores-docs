@@ -74,6 +74,7 @@ nav:
       - Hardware requirements: requirements.md
       - First-run AI setup: ai-setup.md
       - Capabilities & how to enable each: capabilities.md
+      - Redirect an Ollama client to SynapCores: ollama-howto.md
       - Web UI: web-ui.md
       - Run on macOS: macos.md
   - Reference:
@@ -81,6 +82,7 @@ nav:
       - NLI — claim verification (REST + SQL): nli.md
       - Decision model (d1) — one-call decisions: decisions.md
       - REST API (OpenAPI + Swagger UI): api-reference.md
+      - Ollama-compatible API (drop-in replacement): ollama-api.md
       - MCP setup (Claude / Cursor / Continue / Windsurf / Zed / LangChain): mcp-setup.md
       - Limits & quotas: limits.md
       - Filesystem Collections: filesystem-rag.md

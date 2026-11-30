@@ -24,7 +24,9 @@ This page wires up the **generative + embedding provider**. For a capability-by-
     **in-process** and pulls them on demand from the model registry with `synapcores pull`
     (the same `name:tag` scheme as Ollama, but no separate Ollama daemon). Your data never
     leaves the box. You can also point at an Ollama server or a hosted API — see the three
-    options below.
+    options below. And in the other direction, SynapCores **serves** an Ollama-compatible API
+    from that same in-process engine, so existing Ollama clients can point *at* SynapCores —
+    see [Ollama-compatible API](ollama-api.md).
 
 ## The default config
 
@@ -121,6 +123,14 @@ model    = "llama3.2"
 ```bash
 sudo systemctl restart synapcores
 ```
+
+!!! tip "Two directions — don't confuse them"
+    **Option 2 points SynapCores *out* at a separate Ollama daemon** (`provider = "ollama"`).
+    That is different from SynapCores **serving its own Ollama-compatible API** (the
+    *drop-in replacement*), where an existing Ollama client points *in* at SynapCores and the
+    **native in-process engine** answers — no Ollama daemon required. That inbound surface is
+    enabled by default; see [Ollama-compatible API](ollama-api.md) and the how-to,
+    [Redirect an Ollama client to SynapCores](ollama-howto.md).
 
 ### Option 3 — External provider (OpenAI / Anthropic / Gemini)
 
