@@ -90,6 +90,7 @@ nav:
   - Releases:
       - Overview: releases/index.md
       - Full changelog (v1.0 → latest): releases/changelog.md
+      - v2.5.2-ce — Steady memory on long-running engines: releases/v2.5.2-ce.md
       - v2.5.0-ce — Decisions in one call (the d1 decision model): releases/v2.5.0-ce.md
       - v2.4.0-ce — COPY query results to lake (partitioned Parquet in one statement): releases/v2.4.0-ce.md
       - v2.3.3-ce — Calendar date math you can trust + sturdier external Parquet: releases/v2.3.3-ce.md
